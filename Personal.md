@@ -16,7 +16,7 @@ My nonacademic interests are reading; hiking; running; strategy games, RPGs, and
 ## Favorite Books:
 Catch 22  
 The Sympathizer  
-Look to Windward  
+Infinite Jest
 The Lathe of Heaven  
 
 ## Favorite Games:
