@@ -8,6 +8,7 @@ relative_links:
 
 include:
   - index.md
+  - Personal.md
 
 
 remote_theme: vaibhavvikas/jekyll-theme-minimalistic
